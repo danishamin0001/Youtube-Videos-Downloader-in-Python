@@ -1,4 +1,4 @@
-This YouTube Video Downloader Web App 🎬 is a lightweight yet powerful project built with Python, Flask, Bootstrap, and Pytube 🚀. It allows users to easily download YouTube videos in multiple qualities (HD, SD, MP4) through a clean and user-friendly interface ✨. The app is designed to be simple, fast, and efficient, making it a perfect beginner-friendly open-source project for anyone interested in Python web development or Flask projects.
+This YouTube Video Downloader Website 🎬 is a lightweight yet powerful project built with Python, Flask, Bootstrap, and Pytube 🚀. It allows users to easily download YouTube videos in multiple qualities (HD, SD, MP4) through a clean and user-friendly interface ✨. The app is designed to be simple, fast, and efficient, making it a perfect beginner-friendly open-source project for anyone interested in Python web development or Flask projects.
 
 With this tool, users can paste any YouTube link, preview the video title and thumbnail, and choose from a list of available download options. The backend is powered by Flask (for routing and request handling) and Pytube (for extracting video streams), while the frontend is styled with Bootstrap to deliver a responsive and professional design 🌐.
 
@@ -28,7 +28,7 @@ Using external libraries (Pytube)
 
 Building clean UIs with Bootstrap
 
-End-to-end Python web app deployment
+End-to-end Python web deployment
 
 🔍 Keywords / Tags
 
