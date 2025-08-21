@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download Options</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+<div class="container text-center mt-5">
+    <h2>{{ yt.title }}</h2>
+    <img src="{{ yt.thumbnail_url }}" class="img-fluid mb-3 rounded shadow" style="max-width: 400px;">
+    <h4>Select Quality:</h4>
+    <ul class="list-group">
+        {% for stream in streams %}
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                {{ stream.resolution }} - {{ stream.mime_type }}
+                <a href="{{ url_for('download', itag=stream.itag, encoded_url=encoded_url) }}" 
+                   class="btn btn-success">Download</a>
+            </li>
+        {% endfor %}
+    </ul>
+</div>
+</body>
+</html>

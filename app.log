@@ -1,0 +1,137 @@
+2025-08-20 09:59:21,090 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-20 09:59:21,094 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 09:59:21,097 - INFO -  * Restarting with stat
+2025-08-20 09:59:22,391 - WARNING -  * Debugger is active!
+2025-08-20 09:59:22,407 - INFO -  * Debugger PIN: 238-974-310
+2025-08-20 09:59:25,951 - INFO - 127.0.0.1 - - [20/Aug/2025 09:59:25] "GET / HTTP/1.1" 200 -
+2025-08-20 09:59:55,921 - INFO - Processing YouTube URL: https://www.youtube.com/watch?v=5d9zRCpHLNg&ab_channel=SpiceEats
+2025-08-20 09:59:55,921 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 09:59:55,929 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 09:59:55,931 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 09:59:56,750 - DEBUG - VisitorData obtained successfully
+2025-08-20 09:59:57,662 - DEBUG - Found title in vid_info
+2025-08-20 09:59:57,662 - INFO - Video title: GRILLED CHICKEN WITH GARLIC AND LEMON | GRILLED CHICKEN RECIPE
+2025-08-20 09:59:57,662 - DEBUG - applying descrambler
+2025-08-20 09:59:57,666 - DEBUG - Streams found: ['<Stream: itag="399" mime_type="video/mp4" res="1080p" fps="25fps" vcodec="av01.0.08M.08" progressive="False" sabr="False" type="video">', '<Stream: itag="137" mime_type="video/mp4" res="1080p" fps="25fps" vcodec="avc1.640028" progressive="False" sabr="False" type="video">', '<Stream: itag="398" mime_type="video/mp4" res="720p" fps="25fps" vcodec="av01.0.05M.08" progressive="False" sabr="False" type="video">', '<Stream: itag="136" mime_type="video/mp4" res="720p" fps="25fps" vcodec="avc1.4d401f" progressive="False" sabr="False" type="video">', '<Stream: itag="397" mime_type="video/mp4" res="480p" fps="25fps" vcodec="av01.0.04M.08" progressive="False" sabr="False" type="video">', '<Stream: itag="135" mime_type="video/mp4" res="480p" fps="25fps" vcodec="avc1.4d401e" progressive="False" sabr="False" type="video">', '<Stream: itag="396" mime_type="video/mp4" res="360p" fps="25fps" vcodec="av01.0.01M.08" progressive="False" sabr="False" type="video">', '<Stream: itag="134" mime_type="video/mp4" res="360p" fps="25fps" vcodec="avc1.4d401e" progressive="False" sabr="False" type="video">', '<Stream: itag="18" mime_type="video/mp4" res="360p" fps="25fps" vcodec="avc1.42001E" acodec="mp4a.40.2" progressive="True" sabr="False" type="video">', '<Stream: itag="395" mime_type="video/mp4" res="240p" fps="25fps" vcodec="av01.0.00M.08" progressive="False" sabr="False" type="video">', '<Stream: itag="133" mime_type="video/mp4" res="240p" fps="25fps" vcodec="avc1.4d4015" progressive="False" sabr="False" type="video">', '<Stream: itag="394" mime_type="video/mp4" res="144p" fps="25fps" vcodec="av01.0.00M.08" progressive="False" sabr="False" type="video">', '<Stream: itag="160" mime_type="video/mp4" res="144p" fps="25fps" vcodec="avc1.4d400c" progressive="False" sabr="False" type="video">']
+2025-08-20 09:59:57,733 - INFO - 127.0.0.1 - - [20/Aug/2025 09:59:57] "POST / HTTP/1.1" 200 -
+2025-08-20 10:00:17,618 - INFO - Download requested for URL: https://www.youtube.com/watch?v=5d9zRCpHLNg&ab_channel=SpiceEats, itag: 397
+2025-08-20 10:00:17,620 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:00:17,620 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:00:17,620 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:00:18,371 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:00:19,112 - DEBUG - applying descrambler
+2025-08-20 10:00:19,124 - DEBUG - Found title in vid_info
+2025-08-20 10:00:19,129 - INFO - Downloading stream: 480p for video: GRILLED CHICKEN WITH GARLIC AND LEMON | GRILLED CHICKEN RECIPE
+2025-08-20 10:00:19,130 - DEBUG - downloading (18369597 total bytes) file to D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:00:46,861 - DEBUG - download remaining: 8932413
+2025-08-20 10:01:08,231 - DEBUG - download remaining: 0
+2025-08-20 10:01:08,236 - DEBUG - download finished
+2025-08-20 10:01:08,273 - INFO - 127.0.0.1 - - [20/Aug/2025 10:01:08] "GET /download/397/https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D5d9zRCpHLNg%2526ab_channel%253DSpiceEats HTTP/1.1" 200 -
+2025-08-20 10:01:41,296 - INFO - Cleaning up file: D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:01:48,831 - INFO - Download requested for URL: https://www.youtube.com/watch?v=5d9zRCpHLNg&ab_channel=SpiceEats, itag: 397
+2025-08-20 10:01:48,833 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:01:48,833 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:01:48,833 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:01:49,747 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:01:50,305 - DEBUG - applying descrambler
+2025-08-20 10:01:50,311 - DEBUG - Found title in vid_info
+2025-08-20 10:01:50,311 - INFO - Downloading stream: 480p for video: GRILLED CHICKEN WITH GARLIC AND LEMON | GRILLED CHICKEN RECIPE
+2025-08-20 10:01:50,314 - DEBUG - downloading (18369597 total bytes) file to D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:02:16,889 - DEBUG - download remaining: 8932413
+2025-08-20 10:02:38,335 - DEBUG - download remaining: 0
+2025-08-20 10:02:38,336 - DEBUG - download finished
+2025-08-20 10:02:38,350 - INFO - 127.0.0.1 - - [20/Aug/2025 10:02:38] "GET /download/397/https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D5d9zRCpHLNg%2526ab_channel%253DSpiceEats HTTP/1.1" 200 -
+2025-08-20 10:02:42,892 - INFO - Download requested for URL: https://www.youtube.com/watch?v=5d9zRCpHLNg&ab_channel=SpiceEats, itag: 398
+2025-08-20 10:02:42,896 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:02:42,922 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:02:42,930 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:02:43,688 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:02:44,361 - DEBUG - applying descrambler
+2025-08-20 10:02:44,366 - DEBUG - Found title in vid_info
+2025-08-20 10:02:44,368 - INFO - Downloading stream: 720p for video: GRILLED CHICKEN WITH GARLIC AND LEMON | GRILLED CHICKEN RECIPE
+2025-08-20 10:02:44,371 - DEBUG - downloading (34495048 total bytes) file to D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:02:44,446 - INFO - Cleaning up file: D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:03:08,740 - DEBUG - download remaining: 25057864
+2025-08-20 10:03:28,949 - DEBUG - download remaining: 15620680
+2025-08-20 10:03:54,688 - DEBUG - download remaining: 6183496
+2025-08-20 10:04:19,194 - DEBUG - download remaining: 0
+2025-08-20 10:04:19,195 - DEBUG - download finished
+2025-08-20 10:04:19,232 - INFO - 127.0.0.1 - - [20/Aug/2025 10:04:19] "GET /download/398/https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D5d9zRCpHLNg%2526ab_channel%253DSpiceEats HTTP/1.1" 200 -
+2025-08-20 10:04:54,929 - INFO - Download requested for URL: https://www.youtube.com/watch?v=5d9zRCpHLNg&ab_channel=SpiceEats, itag: 136
+2025-08-20 10:04:54,972 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:04:54,985 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:04:55,003 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:04:59,955 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:05:00,985 - DEBUG - applying descrambler
+2025-08-20 10:05:01,006 - DEBUG - Found title in vid_info
+2025-08-20 10:05:01,023 - INFO - Downloading stream: 720p for video: GRILLED CHICKEN WITH GARLIC AND LEMON | GRILLED CHICKEN RECIPE
+2025-08-20 10:05:01,072 - DEBUG - downloading (32013955 total bytes) file to D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:05:01,157 - INFO - Cleaning up file: D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:05:21,056 - DEBUG - download remaining: 22576771
+2025-08-20 10:05:48,905 - DEBUG - download remaining: 13139587
+2025-08-20 10:06:17,135 - DEBUG - download remaining: 3702403
+2025-08-20 10:06:25,462 - DEBUG - download remaining: 0
+2025-08-20 10:06:25,471 - DEBUG - download finished
+2025-08-20 10:06:25,519 - INFO - 127.0.0.1 - - [20/Aug/2025 10:06:25] "GET /download/136/https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D5d9zRCpHLNg%2526ab_channel%253DSpiceEats HTTP/1.1" 200 -
+2025-08-20 10:07:16,117 - INFO - Cleaning up file: D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:08:53,987 - INFO -  * Detected change in 'D:\\all_data\\projects\\yt_vid_down\\app.py', reloading
+2025-08-20 10:08:54,370 - INFO -  * Restarting with stat
+2025-08-20 10:08:56,475 - WARNING -  * Debugger is active!
+2025-08-20 10:08:56,489 - INFO -  * Debugger PIN: 238-974-310
+2025-08-20 10:09:18,057 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-20 10:09:18,065 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-20 10:09:18,067 - INFO -  * Restarting with stat
+2025-08-20 10:09:19,286 - WARNING -  * Debugger is active!
+2025-08-20 10:09:19,308 - INFO -  * Debugger PIN: 238-974-310
+2025-08-20 10:09:27,710 - INFO - 127.0.0.1 - - [20/Aug/2025 10:09:27] "GET / HTTP/1.1" 200 -
+2025-08-20 10:09:44,247 - INFO - Processing YouTube URL: https://www.youtube.com/watch?v=5d9zRCpHLNg&ab_channel=SpiceEats
+2025-08-20 10:09:44,247 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:09:44,247 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:09:44,247 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:09:45,783 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:09:48,036 - DEBUG - Found title in vid_info
+2025-08-20 10:09:48,036 - INFO - Video title: GRILLED CHICKEN WITH GARLIC AND LEMON | GRILLED CHICKEN RECIPE
+2025-08-20 10:09:48,039 - DEBUG - applying descrambler
+2025-08-20 10:09:48,044 - DEBUG - Streams found: ['<Stream: itag="18" mime_type="video/mp4" res="360p" fps="25fps" vcodec="avc1.42001E" acodec="mp4a.40.2" progressive="True" sabr="False" type="video">']
+2025-08-20 10:09:48,069 - INFO - 127.0.0.1 - - [20/Aug/2025 10:09:48] "POST / HTTP/1.1" 200 -
+2025-08-20 10:09:52,903 - INFO - Download requested for URL: https://www.youtube.com/watch?v=5d9zRCpHLNg&ab_channel=SpiceEats, itag: 18
+2025-08-20 10:09:52,903 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:09:52,906 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:09:52,906 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:09:53,655 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:09:54,333 - DEBUG - applying descrambler
+2025-08-20 10:09:54,334 - DEBUG - Found title in vid_info
+2025-08-20 10:09:54,334 - INFO - Downloading stream: 360p for video: GRILLED CHICKEN WITH GARLIC AND LEMON | GRILLED CHICKEN RECIPE
+2025-08-20 10:09:54,583 - DEBUG - downloading (17412874 total bytes) file to D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:10:20,546 - DEBUG - download remaining: 7975690
+2025-08-20 10:10:40,876 - DEBUG - download remaining: 0
+2025-08-20 10:10:40,876 - DEBUG - download finished
+2025-08-20 10:10:40,903 - INFO - 127.0.0.1 - - [20/Aug/2025 10:10:40] "GET /download/18/https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D5d9zRCpHLNg%2526ab_channel%253DSpiceEats HTTP/1.1" 200 -
+2025-08-20 10:11:06,099 - INFO - Cleaning up file: D:\all_data\projects\yt_vid_down\downloads\GRILLED CHICKEN WITH GARLIC AND LEMON  GRILLED CHICKEN RECIPE.mp4
+2025-08-20 10:12:33,648 - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:33] "GET / HTTP/1.1" 200 -
+2025-08-20 10:12:40,890 - INFO - Processing YouTube URL: https://www.youtube.com/watch?v=4vkhLwi82-I&list=RD4vkhLwi82-I&start_radio=1&ab_channel=YousafSalli
+2025-08-20 10:12:40,890 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:12:40,891 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:12:40,891 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:12:42,038 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:12:44,038 - DEBUG - Found title in vid_info
+2025-08-20 10:12:44,039 - INFO - Video title: Jaanay Iss Dil | Hadiqa Kiani | Qawwali |  Production by Mian Yousaf Salahuddin for Sufiscore
+2025-08-20 10:12:44,039 - DEBUG - applying descrambler
+2025-08-20 10:12:44,041 - DEBUG - Streams found: ['<Stream: itag="18" mime_type="video/mp4" res="360p" fps="25fps" vcodec="avc1.42001E" acodec="mp4a.40.2" progressive="True" sabr="False" type="video">']
+2025-08-20 10:12:44,043 - INFO - 127.0.0.1 - - [20/Aug/2025 10:12:44] "POST / HTTP/1.1" 200 -
+2025-08-20 10:12:52,525 - INFO - Download requested for URL: https://www.youtube.com/watch?v=4vkhLwi82-I&list=RD4vkhLwi82-I&start_radio=1&ab_channel=YousafSalli, itag: 18
+2025-08-20 10:12:52,525 - DEBUG - matched regex search: (?:v=|\/)([0-9A-Za-z_-]{11}).*
+2025-08-20 10:12:52,526 - DEBUG - Cache directory 'D:\all_data\projects\yt_vid_down\venv\lib\site-packages\pytubefix\__cache__' does not exist.
+2025-08-20 10:12:52,526 - DEBUG - Looking for visitorData in InnerTube API
+2025-08-20 10:12:53,156 - DEBUG - VisitorData obtained successfully
+2025-08-20 10:12:55,173 - DEBUG - applying descrambler
+2025-08-20 10:12:55,175 - DEBUG - Found title in vid_info
+2025-08-20 10:12:55,175 - INFO - Downloading stream: 360p for video: Jaanay Iss Dil | Hadiqa Kiani | Qawwali |  Production by Mian Yousaf Salahuddin for Sufiscore
+2025-08-20 10:12:56,975 - DEBUG - downloading (16408019 total bytes) file to D:\all_data\projects\yt_vid_down\downloads\Jaanay Iss Dil  Hadiqa Kiani  Qawwali   Production by Mian Yousaf Salahuddin for Sufiscore.mp4
+2025-08-20 10:13:27,073 - DEBUG - download remaining: 6970835
+2025-08-20 10:13:50,057 - DEBUG - download remaining: 0
+2025-08-20 10:13:50,061 - DEBUG - download finished
+2025-08-20 10:13:50,120 - INFO - 127.0.0.1 - - [20/Aug/2025 10:13:50] "GET /download/18/https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253D4vkhLwi82-I%2526list%253DRD4vkhLwi82-I%2526start_radio%253D1%2526ab_channel%253DYousafSalli HTTP/1.1" 200 -
+2025-08-20 10:14:17,429 - INFO - Cleaning up file: D:\all_data\projects\yt_vid_down\downloads\Jaanay Iss Dil  Hadiqa Kiani  Qawwali   Production by Mian Yousaf Salahuddin for Sufiscore.mp4
